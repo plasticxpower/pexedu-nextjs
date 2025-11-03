@@ -1,0 +1,8 @@
+# Scientific names (one per line)
+Ambystoma mexicanum
+Rana temporaria
+Bufo bufo
+Hyla cinerea
+Xenopus laevis
+
+

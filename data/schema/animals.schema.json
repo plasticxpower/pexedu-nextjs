@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/animals.schema.json",
+  "title": "Animals Dataset",
+  "type": "object",
+  "required": ["version", "groups", "items"],
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["mammals", "fish", "amphibians", "reptiles", "birds"]
+      },
+      "minItems": 5,
+      "uniqueItems": true
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "group",
+          "commonName",
+          "scientificName",
+          "size",
+          "lifeExpectancy",
+          "habitat",
+          "funFact",
+          "image",
+          "source"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 3 },
+          "group": { "type": "string", "enum": ["mammals", "fish", "amphibians", "reptiles", "birds"] },
+          "commonName": { "type": "string", "minLength": 2 },
+          "scientificName": { "type": "string", "minLength": 2 },
+          "size": { "type": "string", "minLength": 2 },
+          "lifeExpectancy": { "type": "string", "minLength": 2 },
+          "habitat": { "type": "string", "minLength": 2 },
+          "funFact": { "type": "string", "minLength": 2 },
+          "image": { "type": "string", "pattern": "^/animals/" },
+          "source": { "type": "string", "format": "uri" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
+
+

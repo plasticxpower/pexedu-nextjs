@@ -1,0 +1,8 @@
+# Scientific names (one per line)
+Aptenodytes forsteri
+Haliaeetus leucocephalus
+Struthio camelus
+Spheniscus demersus
+Falco peregrinus
+
+

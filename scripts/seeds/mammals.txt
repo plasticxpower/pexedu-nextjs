@@ -1,0 +1,8 @@
+# Scientific names (one per line)
+Panthera leo
+Loxodonta africana
+Gorilla gorilla
+Panthera tigris
+Canis lupus
+
+

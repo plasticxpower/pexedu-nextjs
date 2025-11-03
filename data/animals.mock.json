@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "groups": ["mammals", "fish", "amphibians", "reptiles", "birds"],
+  "items": [
+    {
+      "id": "mammals:panthera-leo",
+      "group": "mammals",
+      "commonName": "Lion",
+      "scientificName": "Panthera leo",
+      "size": "1.2 m at shoulder; 150–250 kg",
+      "lifeExpectancy": "10–14 years (wild)",
+      "habitat": "Savannas and grasslands of sub-Saharan Africa",
+      "funFact": "A lion’s roar can be heard up to 8 km away.",
+      "image": "/animals/mammals/panthera-leo.jpg",
+      "source": "https://www.britannica.com/animal/lion"
+    },
+    {
+      "id": "mammals:loxodonta-africana",
+      "group": "mammals",
+      "commonName": "African elephant",
+      "scientificName": "Loxodonta africana",
+      "size": "2.5–4 m at shoulder; 2,700–6,300 kg",
+      "lifeExpectancy": "60–70 years",
+      "habitat": "Savannas, forests, and deserts of sub-Saharan Africa",
+      "funFact": "Elephants use infrasonic calls to communicate over long distances.",
+      "image": "/animals/mammals/loxodonta-africana.jpg",
+      "source": "https://www.britannica.com/animal/elephant"
+    },
+    {
+      "id": "fish:salmo-salar",
+      "group": "fish",
+      "commonName": "Atlantic salmon",
+      "scientificName": "Salmo salar",
+      "size": "71–76 cm; 3.6–5.4 kg (adults)",
+      "lifeExpectancy": "3–8 years",
+      "habitat": "North Atlantic Ocean and coastal rivers",
+      "funFact": "Atlantic salmon return to their natal rivers to spawn.",
+      "image": "/animals/fish/salmo-salar.jpg",
+      "source": "https://www.britannica.com/animal/Atlantic-salmon"
+    },
+    {
+      "id": "birds:aptenodytes-forsteri",
+      "group": "birds",
+      "commonName": "Emperor penguin",
+      "scientificName": "Aptenodytes forsteri",
+      "size": "1.1–1.3 m; 22–45 kg",
+      "lifeExpectancy": "15–20 years",
+      "habitat": "Antarctic sea ice and surrounding waters",
+      "funFact": "Male emperor penguins incubate eggs on their feet during winter.",
+      "image": "/animals/birds/aptenodytes-forsteri.jpg",
+      "source": "https://www.britannica.com/animal/emperor-penguin"
+    }
+  ]
+}
+
+

@@ -1,0 +1,8 @@
+# Scientific names (one per line)
+Salmo salar
+Thunnus albacares
+Gadus morhua
+Scomber scombrus
+Oncorhynchus mykiss
+
+
